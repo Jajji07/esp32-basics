@@ -1,6 +1,6 @@
 # ESP32 basics
 
-Small starter sketches for the Seeed Studio XIAO ESP32S3. These are practice examples, not finished projects. They were drafted with AI help and compile for the board, but have not been run on hardware yet.
+Small starter sketches for the Seeed Studio XIAO ESP32S3. These are practice examples, not finished projects. They compile for the board, but have not been run on hardware yet.
 
 | Sketch | Shows | Pins |
 |---|---|---|
